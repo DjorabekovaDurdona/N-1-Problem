@@ -1,2 +1,2 @@
-# N-1-Problem
+# N+1-Problem
 SQLAlchemy "N+1 Problem".
